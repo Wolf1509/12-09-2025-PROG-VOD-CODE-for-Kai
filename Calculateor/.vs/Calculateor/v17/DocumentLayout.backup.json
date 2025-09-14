@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54515720-0843-499B-836C-22659F7526C7}|CalculatorNUnitTest\\CalculatorNUnitTest.csproj|c:\\users\\khhan\\documents\\visual studio 2022\\programs ~ prog ~ sem 2\\14. 12.09.2025\\calculateor\\calculatornunittest\\calculatorunitetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54515720-0843-499B-836C-22659F7526C7}|CalculatorNUnitTest\\CalculatorNUnitTest.csproj|solutionrelative:calculatornunittest\\calculatorunitetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543A8BE2-C0A7-4499-B0CD-781DBBCBF250}|Calculator\\Calculator.csproj|c:\\users\\khhan\\documents\\visual studio 2022\\programs ~ prog ~ sem 2\\14. 12.09.2025\\calculateor\\calculator\\calculators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543A8BE2-C0A7-4499-B0CD-781DBBCBF250}|Calculator\\Calculator.csproj|solutionrelative:calculator\\calculators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2744287-FEEA-4BE4-9920-0A77C5658405}|CustomerNUnitTest\\CustomerNUnitTest.csproj|c:\\users\\khhan\\documents\\visual studio 2022\\programs ~ prog ~ sem 2\\14. 12.09.2025\\calculateor\\customernunittest\\customernunittest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2744287-FEEA-4BE4-9920-0A77C5658405}|CustomerNUnitTest\\CustomerNUnitTest.csproj|solutionrelative:customernunittest\\customernunittest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D99B0498-9060-44C8-9E65-F00B4B19FCD6}|CalculatorMSTest\\CalculatorMSTest.csproj|c:\\users\\khhan\\documents\\visual studio 2022\\programs ~ prog ~ sem 2\\14. 12.09.2025\\calculateor\\calculatormstest\\calculatormstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D99B0498-9060-44C8-9E65-F00B4B19FCD6}|CalculatorMSTest\\CalculatorMSTest.csproj|solutionrelative:calculatormstest\\calculatormstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543A8BE2-C0A7-4499-B0CD-781DBBCBF250}|Calculator\\Calculator.csproj|c:\\users\\khhan\\documents\\visual studio 2022\\programs ~ prog ~ sem 2\\14. 12.09.2025\\calculateor\\calculator\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543A8BE2-C0A7-4499-B0CD-781DBBCBF250}|Calculator\\Calculator.csproj|solutionrelative:calculator\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerNUnitTest.cs",
+              "DocumentMoniker": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\CustomerNUnitTest\\CustomerNUnitTest.cs",
+              "RelativeDocumentMoniker": "CustomerNUnitTest\\CustomerNUnitTest.cs",
+              "ToolTip": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\CustomerNUnitTest\\CustomerNUnitTest.cs",
+              "RelativeToolTip": "CustomerNUnitTest\\CustomerNUnitTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:18:57.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\Calculator\\Customer.cs",
+              "RelativeDocumentMoniker": "Calculator\\Customer.cs",
+              "ToolTip": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\Calculator\\Customer.cs",
+              "RelativeToolTip": "Calculator\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:09:45.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculators.cs",
+              "DocumentMoniker": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\Calculator\\Calculators.cs",
+              "RelativeDocumentMoniker": "Calculator\\Calculators.cs",
+              "ToolTip": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\Calculator\\Calculators.cs",
+              "RelativeToolTip": "Calculator\\Calculators.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvygAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:26:07.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalculatorMSTest.cs",
+              "DocumentMoniker": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\CalculatorMSTest\\CalculatorMSTest.cs",
+              "RelativeDocumentMoniker": "CalculatorMSTest\\CalculatorMSTest.cs",
+              "ToolTip": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\CalculatorMSTest\\CalculatorMSTest.cs",
+              "RelativeToolTip": "CalculatorMSTest\\CalculatorMSTest.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA2wB4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:27:42.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalculatorUNiteTest.cs",
+              "DocumentMoniker": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\CalculatorNUnitTest\\CalculatorUNiteTest.cs",
+              "RelativeDocumentMoniker": "CalculatorNUnitTest\\CalculatorUNiteTest.cs",
+              "ToolTip": "C:\\Users\\khhan\\Documents\\Visual Studio 2022\\Programs ~ Prog ~ Sem 2\\14. 12.09.2025\\Calculateor\\CalculatorNUnitTest\\CalculatorUNiteTest.cs",
+              "RelativeToolTip": "CalculatorNUnitTest\\CalculatorUNiteTest.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:27:46.456Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
